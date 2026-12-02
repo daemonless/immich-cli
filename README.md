@@ -16,11 +16,6 @@ Source: dbuild templates
 | **Registry** | `ghcr.io/daemonless/immich-cli` |
 | **Source** | []() |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Deployment
 
 ### Podman CLI
@@ -31,6 +26,11 @@ podman run --rm \
 ```
 
 Save as `run.sh`, then run `sh run.sh`.
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

@@ -5,7 +5,7 @@
 # layer (node/WASI init never completes; `upload --help` ran 28 min, no output).
 # Upstream: https://github.com/immich-app/immich (packages/cli)  — npm @immich/cli (AGPL-3.0)
 
-ARG BASE_TAG=15-pkg
+ARG BASE_TAG=15.1-pkg
 ARG IMMICH_CLI_VERSION="latest"
 
 # base-core = minimal FreeBSD, NO service supervision (no s6) — the right base for
@@ -33,12 +33,12 @@ LABEL org.opencontainers.image.title="immich-cli" \
 # lodash-es, micromatch and @immich/sdk, none of them native — so a global npm
 # install needs only node + npm, NO C/Rust toolchain (contrast trip, which pulls
 # prebuilt py311 wheels to dodge cargo). Pin the exact version for reproducibility.
-RUN pkg update && pkg install -y ca_root_nss node22 npm-node22 \
+RUN pkg update && pkg install -y ca_root_nss node24 npm-node24 \
     && npm install -g @immich/cli@${IMMICH_CLI_VERSION} \
     && mkdir -p /app \
     && node -p "require('/usr/local/lib/node_modules/@immich/cli/package.json').version" > /app/version \
     && npm cache clean --force \
-    && pkg clean -ay && rm -rf /var/cache/pkg/* /root/.npm
+    && pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /root/.npm
 
 # npm runs as root under the base image's restrictive umask, so it installs the
 # global module tree mode 700 / root-only — the unprivileged `bsd` user then

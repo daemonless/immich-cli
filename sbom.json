@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T11:28:05Z",
+  "generated": "2026-12-16T21:52:57Z",
   "image": "immich-cli",
   "tags": {
     "latest": {
-      "app_version": "3.4.2",
+      "app_version": "3.4.3",
       "arch": "amd64",
-      "generated": "2026-12-16T11:27:20Z",
+      "generated": "2026-12-16T21:52:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -503,7 +503,7 @@
           {
             "name": "@immich/cli",
             "purl": "",
-            "version": "3.4.2"
+            "version": "3.4.3"
           },
           {
             "name": "@isaacs/fs-minipass",

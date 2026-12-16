@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T11:25:30Z",
+  "generated": "2026-12-16T11:28:05Z",
   "image": "immich-cli",
   "tags": {
     "latest": {
       "app_version": "3.4.2",
       "arch": "amd64",
-      "generated": "2026-12-02T11:24:45Z",
+      "generated": "2026-12-16T11:27:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -252,7 +252,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -280,7 +280,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "licenses": [
@@ -288,14 +288,14 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "gmake",
-            "version": "4.4.1"
+            "version": "4.4.1_1"
           },
           {
             "licenses": [
@@ -317,7 +317,7 @@
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -331,7 +331,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -346,14 +346,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -361,14 +361,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.70.0_1"
           },
           {
             "licenses": [
@@ -389,14 +389,14 @@
               "MIT"
             ],
             "name": "libuv",
-            "version": "1.52.1"
+            "version": "1.52.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.3"
+            "version": "9.4.3_1"
           },
           {
             "licenses": [
@@ -417,21 +417,21 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.1"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "ART20"
             ],
             "name": "npm-node24",
-            "version": "12.0.2"
+            "version": "12.0.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -452,14 +452,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -474,7 +474,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           },
           {
             "licenses": [
@@ -489,7 +489,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -703,7 +703,7 @@
           {
             "name": "chokidar",
             "purl": "",
-            "version": "6.0.0"
+            "version": "6.0.1"
           },
           {
             "name": "chownr",
@@ -773,7 +773,7 @@
           {
             "name": "fastq",
             "purl": "",
-            "version": "1.20.3"
+            "version": "1.20.5"
           },
           {
             "name": "fdir",

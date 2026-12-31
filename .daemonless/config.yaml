@@ -3,6 +3,7 @@
 
 x-daemonless:
   class: cli
+  category: "Media & Photos"
   appjail: false
 
 build:
